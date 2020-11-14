@@ -54,7 +54,7 @@ These are the terms in Midior Shower, in the following format:
 ### Wormhole
 `portal`
 * Ancient relic from a long dead civilization that transports across space, time and dimension.
-* Three known types:
+* Four known types:
 1. **Tutorial**: Warps to a secure dimension where other beings train up would-be adventurers. Entry point for new players.
 2. **Training**: Allows practice against dummies. Useful to get a routine going without potential consequences.
 3. **Travel**: Takes the player to another player's planetoid to visit.
