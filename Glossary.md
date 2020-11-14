@@ -1,4 +1,3 @@
-# Glossary
 These are the terms in Midior Shower, in the following format:
 
 ### Term
