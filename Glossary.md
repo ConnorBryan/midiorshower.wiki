@@ -1,7 +1,7 @@
 ## Credit
 * Kudos to the creators.
 * "Song Title" - Artist & Composer
-* <social media links>
+* \<social media links for artist and composer>
 
 ### Piece
 * A combination of background art and a short song that acts as the setting for an encounter.
