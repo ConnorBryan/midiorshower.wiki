@@ -47,11 +47,11 @@ The player's sign is Pisces, which has a value of 12. The enemy has a sign of Sa
 
 _Note: in the event that both the layer and the enemy are the same distance from the song's sign, the first entity to hit the key corresponding to the song's sign will go first.
 
-## 1. The First Solo Occurs
+## 2. The First Solo Occurs
 
 Once the first actor is decided, they begin their turn with half of their solo gauge ticking down. While the solo gauge is going down, the character is said to be "repping" (IOW "representing their transmusical ability). During this time, their transmutation circle of fifths will become fully opaque, and the player may enter motifs via MIDI input or by clicking or touching the inner circles with signs.
 
-## 2. Performing a Motif
+## 3. Performing a Motif
 
 When a character enters a combination of notes that matches a motif, a judgment system determines the efficacy of the spell. If the combination of keys is invalid, the transmutation circle of fifths will fizzle, and an inspiration penalty will be inflected on the caster. If the combinations matches, however, a scoring system is used to determine what sort of an effect will occur. Every motif has a maximum potential effect, but that actual effect that occurs depends on the accuracy of the input.
 
@@ -89,7 +89,7 @@ As a player utilizes various motifs in a fight, it is imperative to keep up diff
 
 After calculating part 1 (7-50 points), part 2 (7-35 points) and part 3 (1-15 points), the motif attempt clocks in at a score value between 15 and 100 points. On a level 1 difficulty chamber, anything less than 21 points results in a backfire (which damages both amplitude and inspiration on the casting player), and anything greater than 75 points results in a critical strike (which immediately increases the motif's effect by 50% and sometimes causes a unique effect to occur. As the difficulty level of the chamber increases, however, the minimum and maximum values for points increases (making it easier to backfire and harder to critically strike). At the highest level, anything less than 45 is a backfire while critical strikes only occur at over 96 points.
 
-## 3. Retaliation
+## 4. Retaliation
 
 After the first turn occurs, the second occurs in much the same fashion. Sometime, enemies will retreat (giving you the victory and an inspiration boost, but causing you to lose out on any loot. The battle will rage back and forth until eventually the enemy or the player decoheres, signalling the end of the battle.
 
@@ -99,6 +99,6 @@ B. If the player reaches 0 inspiration or <5% of their amplitude, the player ins
 
 C. Alternatively, the player may purposely decohere to escape the fight, and in doing so maintains a chance of keeping some of the currency they found in the chamber (thought items and followers are forfeit).
 
-## 3. Post-battle
+## 5. Post-battle
 
 Assuming the player wins the battle, their amplitude is immediately restored, as well as a small amount of inspiration. They may then continue as normal.
