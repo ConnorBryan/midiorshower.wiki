@@ -23,8 +23,8 @@ The first things that occurs when a battle starts is determining who acts first.
 
 ```
 CASE A
-Player Sign: Pisces
-Enemy Sign: Sagittarius
+Player Sign: Signs.Pisces
+Enemy Sign: Signs.Sagittarius
 Piece: 
   id: 'b4b455bf-cb64-4aea-9537-73792cb8bdcf'
   sign: Signs.Aries
@@ -34,6 +34,11 @@ Piece:
       title: "Example Title"
       artist: "Example Artist"
       file: /path/to/file
+    art:
+      title: "Example Title"
+      artist: "Example Artist"
+      file: /path/to/file
+
 
 Outcome:
 The player's sign is Pisces, which has a value of 12. The enemy has a sign of Sagittarius, which has a value of 9. The song's sign is Aries, which has a value of 1. In this case, the player is only a distance of 1 from the song, while the enemy is 4. This means that the player will go first.
@@ -41,3 +46,38 @@ The player's sign is Pisces, which has a value of 12. The enemy has a sign of Sa
 ```
 
 _Note: in the event that both the layer and the enemy are the same distance from the song's sign, the first entity to hit the key corresponding to the song's sign will go first.
+
+## 1. The First Solo Occurs
+
+Once the first actor is decided, they begin their turn with half of their solo gauge ticking down. While the solo gauge is going down, the character is said to be "repping" (IOW "representing their transmusical ability). During this time, their transmutation circle of fifths will become fully opaque, and the player may enter motifs via MIDI input or by clicking or touching the inner circles with signs.
+
+## 2. Performing a Motif
+
+When a character enters a combination of notes that matches a motif, a judgment system determines the efficacy of the spell. If the combination of keys is invalid, the transmutation circle of fifths will fizzle, and an inspiration penalty will be inflected on the caster. If the combinations matches, however, a scoring system is used to determine what sort of an effect will occur. Every motif has a maximum potential effect, but that actual effect that occurs depends on the accuracy of the input.
+
+Listed next are the various categories of consideration.
+
+**1. Relation to Sign [7-50 points]**
+
+If a piece's sign is ♈︎, the cast motif should be of the same sign. If it matches, points for the category are 50. If it doesn't match, the distance between the input sign and the correct sign is calculated. Assuming the player accidentally plays in the sign of ♊, the numerical difference between ♊ (5) and ♈︎ (1) is 4. As the minimum points rewarded can be 5 (which occurs when the exact opposite sign is used at a distance of 6), each subsequent note subtracts 7 from the maximum. In this case, 4 * 7 = 28, 50 - 28 = 22 points received.
+
+**2. Relation to Tempo [7-35 points]**
+
+Every piece has a tempo that determines how often the beat occurs. When a player casts a motif and presses the first sign, a timer begins for one second. Each subsequent keypress that occurs before the second elapses resets the timer and adds another sign to the sequence. Once no more inputs have been made for a sequence, the transmutation circle plays back the pattern. To match the tempo, the player has a few options. 
+
+a. Playing in time.
+
+Assuming the piece has a tempo of 88 BPM, the player can utilize the faint metronome to safely enter their motif at 88 BPM. If the user is within +/- 1 of the BPM, they score the full amount of 35 points. As they become further and further from the correct BPM in either a positive or negative direction, the efficacy of the category deteriorates.
+
+b. Playing in double time.
+
+Using the same 88 BPM song, the player can instead choose to use "double time." This means they can instead enter their motif aiming for 176 BPM, though they will not have that advantage of a built-in metronome to do so. As soon as the entered BPM passes half of the piece's BPM, is is instead compared with the double-time amount of 176. To clarify:
+
+```
+Case A: For 88 BPM piece, player plays motif at 121 BPM. They are 33 BPM of out of a possible 43, giving them a ratio of about 0.23. Multiplying 0.23 times the maximum possible value of 35 results in a value of 8 points.
+
+Case B: For the same 88 BPM piece, player plays motif at 138 BPM. Because this number is higher than the base BPM of the piece (88) plus half of the base BPM (88 + 44 = 132), the player is judged against the second tier of playing speed. In this example, double time would be 88 * 2 = 176 BPM, and 176 - 138 = 38. The player is still off, but they were compared against a higher number.
+```
+
+The trade-off of double time is simple: by playing faster you can get more motifs out during a single solo, but you stand a chance of being far off and having less effect while wasting valuable inspiration. It's a tough decision to make.
+```
