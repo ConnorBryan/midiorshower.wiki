@@ -81,7 +81,13 @@ Case B: For the same 88 BPM piece, player plays motif at 138 BPM. Because this n
 
 The trade-off of double time is simple: by playing faster you can get more motifs out during a single solo, but you stand a chance of being far off and having less effect while wasting valuable inspiration. It's a tough decision to make.
 
-During a single solo, multiple motifs can be cast. Be wary, though. If a player is in the middle of casting another motif and their solo bar goes out, it will fizzle and they will suffer a minor inspiration loss.
+**3. Stale Solo [1-15 points]**
+
+As a player utilizes various motifs in a fight, it is imperative to keep up different motifs and not fall into a single pattern. To encourage variety and strategy, there is a penalty for reusing the same motif in too short of a time span. The first time a motif is used in a given cycle, it automatically receives the maximum 15 points. If used again right afterward, it's already down to 10. Casting a motif in between will bump the next cast to 13, but it's good to study a variety of rotations to avoid excessive spendature on inspiration.
+
+**4. Combining the Outcome**
+
+After calculating part 1 (7-50 points), part 2 (7-35 points) and part 3 (1-15 points), the motif attempt clocks in at a score value between 15 and 100 points. On a level 1 difficulty chamber, anything less than 21 points results in a backfire (which damages both amplitude and inspiration on the casting player), and anything greater than 75 points results in a critical strike (which immediately increases the motif's effect by 50% and sometimes causes a unique effect to occur. As the difficulty level of the chamber increases, however, the minimum and maximum values for points increases (making it easier to backfire and harder to critically strike). At the highest level, anything less than 45 is a backfire while critical strikes only occur at over 96 points.
 
 ## 3. Retaliation
 
