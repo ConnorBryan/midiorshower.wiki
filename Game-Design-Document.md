@@ -21,9 +21,9 @@ For millions of years, one species dominated the musical multiverse. At a critic
 **Trouble Wormhole**: has a dial device in close proximity, initially set to one but can go as high as 12. When the dial is pushed in, the wormhole spawns and sucks in nearby beings at a hard force. Many monsters and traps exist in these dimensions, as well as fearsome creatures to be overcome. 
 
 
-A new user should work their way through the simulation wormhole first, and after completion by try out the training wormhole, or go straiht into the Trouble Wormhole at a low dial level.
+3. A new user should work their way through the simulation wormhole first, and after completion by try out the training wormhole, or go straight into the Trouble Wormhole at a low dial level.
 
-As the player continues, they will eventually accrue better loot, meet additional followers for their homeworld, and engage in epic fights that will marvel populaces for a thousand years.
+4. As the player continues, they will eventually accrue better loot, meet additional followers for their homeworld, and engage in epic fights that will marvel populaces for a thousand years.
 
 
 **Monetization**
