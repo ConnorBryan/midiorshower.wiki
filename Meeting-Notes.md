@@ -26,6 +26,7 @@ Bassite (from Bass Clef): "Half-Orcs"
 * Came up with the term "Eikos" to describe the lost civilization.
 * Talked about using a deployed version of Storybook to test the game in various states.
 * Talked about what customization of a home planetoid might entail (small scale vs large scale, stage for concert venue for buffs prior to adventure, decorable via artifacts such as remnants and curios, as well as flora and fauna.
+* Discussed how encounters, traps and loot might work in dungeons that don't involve manual movement.
 
 # Tuesday, November 10, 2020
 ## Participants: Connor, Mark, Chris, Greg, Diego
