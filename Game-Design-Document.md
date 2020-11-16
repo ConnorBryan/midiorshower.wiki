@@ -1,11 +1,6 @@
 **Elevator Pitch**
 
-Learn music theory or use what you know while exploring and battling across space and time for the fate of a multiverse.
-
-**Monetization**
-
-* Cut deals with MIDI device manufacturers to release Midior Shower editions of products for a small skim.
-* Explore costs of dropshipping simple MIDI devices.
+Think Animal Crossing meets Stardew Valley meets Final Fantasy VI, taking place in the far future.
 
 **Story**
 
@@ -13,22 +8,19 @@ For millions of years, one species dominated the musical multiverse. At a critic
 
 **Gameplay**
 
-(fill me)
+1. First, a new player creates an Avant Guardian, a special class of Cleffian capable of utilizing the fundamental force of the universe: the infinite harmonic series. The player makes one selection from four possible classes: the Altorese, the Tenorians, the Treblers, or the Bassites. The character creation process is fairly customizable, and entails selecting a name, birth date, nature, and color scheme.
 
-**Elements**
+2. After character creation commences, the new player coheres onto their home planetoid, located somewhere at some time in some dimension. This initial version of their home is small, as no one is singing the hero's praises. Filled with a desire to prove themselves and acquire a more desirable home, the character's exploration attempts has them stumble across a series of wormhole devices:
 
-(fill me)
+1. Simulation Wormhole: leads to a preconfigured dungeon (known as a chamber). By following the linear path, a new player can pick up the mechanics of the game without needing to read through a book on theory.
+2. Training Wormhole: leads to a one-room chamber with an invincible, immortal test target. Here, the active piece (combination of art and music) may be manipulated at will, but no wards are experience are granted in the process.
+3. Travel Wormhole: has a text entry device in close proximity. Upon entering a phrase, the character may travel to another player's home planetoid.
+4. Trouble Wormhole: has a dial device in close proximity, initially set to one but can go as high as 12. When the dial is pushed in, the wormhole spawns and sucks in nearby beings at a hard force. Many monsters and traps exist in these dimensions, as well as fearsome creatures to be overcome. 
 
-**Assets**
 
-***Art***
 
-(fill me)
 
-***Sound***
+**Monetization**
 
-(fill me)
-
-***Animation***
-
-(fill me)
+* Cut deals with MIDI device manufacturers to release Midior Shower editions of products for a small skim.
+* Explore costs of dropshipping simple MIDI devices.
