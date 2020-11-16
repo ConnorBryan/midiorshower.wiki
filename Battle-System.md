@@ -80,4 +80,19 @@ Case B: For the same 88 BPM piece, player plays motif at 138 BPM. Because this n
 ```
 
 The trade-off of double time is simple: by playing faster you can get more motifs out during a single solo, but you stand a chance of being far off and having less effect while wasting valuable inspiration. It's a tough decision to make.
-```
+
+During a single solo, multiple motifs can be cast. Be wary, though. If a player is in the middle of casting another motif and their solo bar goes out, it will fizzle and they will suffer a minor inspiration loss.
+
+## 3. Retaliation
+
+After the first turn occurs, the second occurs in much the same fashion. Sometime, enemies will retreat (giving you the victory and an inspiration boost, but causing you to lose out on any loot. The battle will rage back and forth until eventually the enemy or the player decoheres, signalling the end of the battle.
+
+A. If the enemy is vanquished, the player gains a bit of inspiration (based on how many beings are singing their praise back on the homeworld) and some potential loot (i.e. remnants or curious). The player may then continue further into the chamber, or return home if desired.
+
+B. If the player reaches 0 inspiration or <5% of their amplitude, the player instead decoheres back home, resulting in the loss of all reward founding during that session.
+
+C. Alternatively, the player may purposely decohere to escape the fight, and in doing so maintains a chance of keeping some of the currency they found in the chamber (thought items and followers are forfeit).
+
+## 3. Post-battle
+
+Assuming the player wins the battle, their amplitude is immediately restored, as well as a small amount of inspiration. They may then continue as normal.
